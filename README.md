@@ -1,1 +1,1 @@
-# NewRepo
+# Codeforces-Problem- B. I Hate Maths.cpp
